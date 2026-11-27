@@ -1,0 +1,19 @@
+# Build output
+build/
+out/
+target/
+.gradle/
+*.class
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jython / Python
+*.pyc
+__pycache__/
